@@ -5,30 +5,40 @@ pillars:
     url: "/zazzle/"
     cta: "Explore Zazzle"
     image: "/assets/images/shop/zazzle-shop.webp"
+    image_width: 286
+    image_height: 286
   - title: "3D Printed Products"
     badge: "Shipped to You"
     description: "No 3D printer? Order physical prints through my Thangs print-on-demand store or authorized online & local retailers."
     url: "/3d-printed-products/"
     cta: "Find 3D Prints"
     image: "/assets/images/shop/3d-prints-shop.webp"
+    image_width: 800
+    image_height: 800
   - title: "Supplies & Tools I Use"
     badge: "Curated Gear"
     description: "Every filament, post-processing tool, craft supply, embroidery supply, and studio staple I actually use."
     url: "/supplies/"
     cta: "Browse Supplies"
     image: "/assets/images/shop/supplies-shop.webp"
+    image_width: 800
+    image_height: 800
   - title: "Promo Codes & Referrals"
     badge: "Save Money"
     description: "Save on Polymaker, Cookiecad, Snapmaker, Ray-Ban Meta, Biqu, Epidemic Sound, and more while supporting my work."
     url: "/promo-codes/"
     cta: "View Promo Codes"
     image: "/assets/images/shop/filament-polymaker.webp"
+    image_width: 365
+    image_height: 346
 
 featured:
   - badge: "Storefront"
     title: "Amazon Storefront"
     description: "Browse products I actually use in my studio — office favorites, maker gear, content creation tools, and more."
     image: "/assets/images/shop/amazon-storefront.webp"
+    image_width: 364
+    image_height: 274
     media_fit: "contain"
     links:
       - label: "Shop my Amazon storefront"
@@ -38,6 +48,8 @@ featured:
     title: "Custom Text Cute Little Snowduck Mug"
     description: "Default text says \"Let it snow\" 3 times around the mug — customizable with your own text and font style. Enjoy warm winter drinks with a cute snowman duck!"
     image: "/assets/images/shop/snowduck-mug.webp"
+    image_width: 365
+    image_height: 365
     links:
       - label: "Customize This Mug"
         url: "https://www.zazzle.com/custom_text_cute_little_snowduck_snowman_winter_coffee_mug-256634206693257791"
@@ -46,6 +58,8 @@ featured:
     title: "Cute Little Snowduck Socks"
     description: "Fun duck-patterned socks available on Zazzle! Pair them with 3D printed Snowducks for a fun and functional winter gift."
     image: "/assets/images/shop/snowduck-socks.webp"
+    image_width: 364
+    image_height: 365
     links:
       - label: "Green Background"
         url: "https://www.zazzle.com/cute_little_snowduck_cozy_christmas_red_green_socks-256959858119126043"
@@ -139,6 +153,8 @@ prints_3d:
 promo_codes:
   - brand: "Polymaker"
     logo: "/assets/images/shop/brands/polymaker.webp"
+    logo_width: 168
+    logo_height: 43
     logo_alt: "Polymaker logo"
     offer: "15% off first order"
     code: "KARENCHAU"
@@ -147,6 +163,8 @@ promo_codes:
     url: "https://shop.polymaker.com/KARENCHAU"
   - brand: "Cookiecad"
     logo: "/assets/images/shop/brands/cookiecad.webp"
+    logo_width: 77
+    logo_height: 82
     logo_alt: "Cookiecad logo"
     offer: "5% off"
     code: "KARENCHAUDESIGNS"
@@ -155,6 +173,8 @@ promo_codes:
     url: "https://cookiecad.com/karenchaudesigns"
   - brand: "Snapmaker"
     logo: "/assets/images/shop/brands/snapmaker.webp"
+    logo_width: 162
+    logo_height: 39
     logo_alt: "Snapmaker logo"
     offer: "5% off"
     code: "karen_chau"
@@ -163,6 +183,8 @@ promo_codes:
     url: "https://snapmaker-us.myshopify.com?ref=karen_chau"
   - brand: "Ray-Ban Meta Glasses"
     logo: "/assets/images/shop/brands/meta.svg"
+    logo_width: 24
+    logo_height: 24
     logo_alt: "Meta logo"
     offer: "$30 off"
     description: "I bought these to make it easier to create POV video content. Check out Ray-Ban Meta AI glasses and get $30 off with my link."
@@ -170,6 +192,8 @@ promo_codes:
     url: "https://meta.com/ai-glasses/referrals/QCQ7K9FPCKN9ANENYA6AXFTNJ/?utm_source=mwa&utm_medium=growth&utm_campaign=rbm_referral"
   - brand: "Epidemic Sound"
     logo: "/assets/images/shop/brands/epidemic-sound.webp"
+    logo_width: 77
+    logo_height: 92
     logo_alt: "Epidemic Sound logo"
     offer: "Free trial"
     description: "I use Epidemic Sound for background music and sound effects in my videos — the DaVinci Resolve integration speeds up testing clips right on the timeline."
@@ -177,6 +201,8 @@ promo_codes:
     url: "https://share.epidemicsound.com/pt2sd2"
   - brand: "Biqu"
     logo: "/assets/images/shop/brands/biqu.webp"
+    logo_width: 77
+    logo_height: 62
     logo_alt: "BIQU logo"
     offer: "$5 discount"
     description: "Hotends, build plates, and upgrades for your 3D printer (including the cute Panda series for Bambu Lab printers)."
@@ -184,6 +210,8 @@ promo_codes:
     url: "https://refrr.app/iqg7EGbbEy/115026"
   - brand: "Overture Filament"
     logo: "/assets/images/shop/brands/overture.webp"
+    logo_width: 160
+    logo_height: 56
     logo_alt: "Overture 3D logo"
     logo_surface: "dark"
     offer: "Referral Links"
@@ -201,6 +229,8 @@ promo_codes:
         url: "https://www.amazon.com/dp/B0FND3BMQW?ref=t_ac_view_request_product_image&campaignId=amzn1.campaign.1O1D470YSUYFS&linkCode=tr1&tag=karenchaudesi-20&linkId=amzn1.campaign.1O1D470YSUYFS_1769488998426"
   - brand: "iPad Vector & Animation Apps"
     logo: "/assets/images/shop/brands/linearity.svg"
+    logo_width: 138
+    logo_height: 24
     logo_alt: "Linearity logo"
     offer: "Ambassador Links"
     description: "Apps I use on my iPad to create designs for my 3D models (like March Magnets) and animated GIFs for Twitch emotes."
@@ -211,6 +241,8 @@ promo_codes:
         url: "https://apps.apple.com/app/apple-store/id1219074514?pt=118587639&ct=Ambassador_KarenChau&mt=8"
   - brand: "Amazon Storefront"
     logo: "/assets/images/shop/brands/amazon.svg"
+    logo_width: 512
+    logo_height: 512
     logo_alt: "Amazon logo"
     offer: "Curated Favorites"
     description: "Check out my Amazon storefront where I share products I use! As an Amazon Associate I earn from qualifying purchases."
@@ -218,6 +250,8 @@ promo_codes:
     url: "https://a.co/d/0dq7IlHT"
   - brand: "Board Game Arena"
     logo: "/assets/images/shop/brands/board-game-arena.svg"
+    logo_width: 995
+    logo_height: 493
     logo_alt: "Board Game Arena logo"
     offer: "Free Signup"
     description: "Want to play board games with us on Board Game Arena? It's free — sign up with my referral link so they know I sent you."
