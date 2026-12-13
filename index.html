@@ -42,7 +42,7 @@ redirect_from:
       {% for p in site.data.shop.pillars %}
         <article class="card">
           <a href="{% include link-url.html url=p.url %}" class="card-media shop-card-media">
-            <img src="{{ p.image | relative_url }}" alt="{{ p.title | escape }}" loading="lazy" decoding="async" />
+            <img src="{{ p.image | relative_url }}" alt="{{ p.title | escape }}"{% if p.image_width and p.image_height %} width="{{ p.image_width }}" height="{{ p.image_height }}"{% endif %}{% if forloop.first %} fetchpriority="high"{% elsif forloop.index > 2 %} loading="lazy"{% endif %} decoding="async" />
           </a>
           <div class="card-body">
             <div class="card-meta">
@@ -71,7 +71,7 @@ redirect_from:
       {% for f in site.data.shop.featured %}
         <article class="card">
           <div class="card-media shop-card-media shop-card-media--featured{% if f.media_fit == 'contain' %} shop-card-media--contain{% endif %}">
-            <img src="{{ f.image | relative_url }}" alt="{{ f.title | escape }}" loading="lazy" decoding="async" />
+            <img src="{{ f.image | relative_url }}" alt="{{ f.title | escape }}"{% if f.image_width and f.image_height %} width="{{ f.image_width }}" height="{{ f.image_height }}"{% endif %} loading="lazy" decoding="async" />
           </div>
           <div class="card-body">
             <div class="card-meta">
