@@ -1,4 +1,4 @@
-# Karen Chau Designs — Shop (`shop.karenchaudesigns.com`)
+# Karen Chau Designs -- Shop (`shop.karenchaudesigns.com`)
 
 Dedicated subdomain repository for **Karen Chau Designs** storefronts, Zazzle gifts, physical 3D prints, studio supplies, filaments, and promo codes, built with Jekyll for GitHub Pages.
 
