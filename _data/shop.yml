@@ -25,7 +25,7 @@ pillars:
     image_height: 800
   - title: "Promo Codes & Referrals"
     badge: "Save Money"
-    description: "Save on Polymaker, Cookiecad, Snapmaker, Ray-Ban Meta, Biqu, Epidemic Sound, and more while supporting my work."
+    description: "Save on Polymaker, Cookiecad, Ray-Ban Meta, Biqu, Epidemic Sound, and more while supporting my work."
     url: "/promo-codes/"
     cta: "View Promo Codes"
     image: "/assets/images/shop/filament-polymaker.webp"
@@ -171,16 +171,6 @@ promo_codes:
     description: "Use my Cookiecad referral link and promo code to get 5% off your purchase."
     cta_label: "Shop Cookiecad"
     url: "https://cookiecad.com/karenchaudesigns"
-  - brand: "Snapmaker"
-    logo: "/assets/images/shop/brands/snapmaker.webp"
-    logo_width: 162
-    logo_height: 39
-    logo_alt: "Snapmaker logo"
-    offer: "5% off"
-    code: "karen_chau"
-    description: "Use my Snapmaker referral link and promo code to get 5% off."
-    cta_label: "Shop Snapmaker"
-    url: "https://snapmaker-us.myshopify.com?ref=karen_chau"
   - brand: "Ray-Ban Meta Glasses"
     logo: "/assets/images/shop/brands/meta.svg"
     logo_width: 24
@@ -208,6 +198,15 @@ promo_codes:
     description: "Hotends, build plates, and upgrades for your 3D printer (including the cute Panda series for Bambu Lab printers)."
     cta_label: "Get $5 Off at Biqu"
     url: "https://refrr.app/iqg7EGbbEy/115026"
+  - brand: "Snapmaker"
+    logo: "/assets/images/shop/brands/snapmaker.webp"
+    logo_width: 162
+    logo_height: 39
+    logo_alt: "Snapmaker logo"
+    offer: "Referral Link"
+    description: "Use my Snapmaker referral link to shop 3D printers and accessories while supporting my work at no extra cost to you."
+    cta_label: "Shop Snapmaker"
+    url: "https://snapmaker.sjv.io/shop"
   - brand: "Overture Filament"
     logo: "/assets/images/shop/brands/overture.webp"
     logo_width: 160
